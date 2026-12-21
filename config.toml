@@ -36,14 +36,19 @@ pageRef = "/publications"
 weight = 2
 
 [[menu.main]]
+name = "Open-Source"
+pageRef = "/osc"
+weight = 3
+
+[[menu.main]]
 name = "Blog"
 url = "/posts"
-weight = 3
+weight = 4
 
 [[menu.main]]
 name = "Misc"
 url = "/misc"
-weight = 4
+weight = 5
 
 [markup]
   [markup.goldmark]

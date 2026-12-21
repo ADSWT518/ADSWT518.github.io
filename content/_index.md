@@ -21,6 +21,10 @@ My research interests lie in programming languages and formal method.
 
 See [my publications]({{< relref "/publications" >}}).
 
+### Open Source Contributions
+
+See [my open source contributions]({{< relref "/osc" >}}).
+
 ## Education & Experience
 
 * Master's student in Computer Technology. [**Zhejiang University.**](https://www.zju.edu.cn/english/) 2025.9-2028.6 (expected)
