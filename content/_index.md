@@ -19,7 +19,7 @@ My research interests lie in programming languages and formal method.
 
 ### Publications
 
-NULL 😅
+See [my publications]({{< relref "/publications" >}}).
 
 ## Education & Experience
 

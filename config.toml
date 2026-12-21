@@ -14,6 +14,7 @@ pagination.pagerSize=5 # articles per page
 enableemoji = true
 
 [params]
+  publicationAuthor = "Yazhou Tang"
   favicon="https://img.icons8.com/external-those-icons-lineal-color-those-icons/24/000000/external-rice-restaurant-those-icons-lineal-color-those-icons.png"
 	mode="toggle" # color-mode → light,dark or auto
 	useCDN=false # don't use CDNs for fonts and icons, instead serve them locally.
@@ -30,14 +31,19 @@ url = "/"
 weight = 1
 
 [[menu.main]]
+name = "Publications"
+pageRef = "/publications"
+weight = 2
+
+[[menu.main]]
 name = "Blog"
 url = "/posts"
-weight = 2
+weight = 3
 
 [[menu.main]]
 name = "Misc"
 url = "/misc"
-weight = 3
+weight = 4
 
 [markup]
   [markup.goldmark]

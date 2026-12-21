@@ -1,0 +1,47 @@
+@article{oopsla26,
+author = {
+  Yuan *, Shenghao and
+  Tang *, Yazhou and
+  Cao, Tianci and
+  Besson, Fr{\'e}d{\'e}ric and
+  Talpin, Jean-Pierre and
+  Chen {✉}, Mingshuai
+},
+title = {Formalizing the Linux eBPF Core ISA: A Mechanized Operational Semantics and Its Real-World Applications},
+year = {2026},
+issue_date = {October 2026},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+volume = {10},
+number = {OOPSLA2},
+url = {https://doi.org/10.1145/3839449},
+doi = {10.1145/3839449},
+abstract = {This paper presents a mechanized formal semantics for the Linux eBPF instruction set architecture (ISA). We develop a small-step semantics in Rocq that faithfully formalizes all 153 sequential in-kernel instructions of the eBPF ISA. The semantics is fully executable and has been validated against the official Linux eBPF test suite. This extensive testing revealed inconsistencies in our original formalization. Using this semantics, we have designed, implemented, and verified the soundness of the bit-level abstract domain employed by the Linux eBPF verifier. Our semantics also complements the existing Linux eBPF documentation by providing a rigorous formal specification. During the formalization process, we have discovered previously unknown bugs in the Linux eBPF implementation, and developed new verifier optimizations; the corresponding kernel patches have been upstreamed.},
+journal = {Proc. ACM Program. Lang.},
+month = oct,
+articleno = {317},
+numpages = {29},
+keywords = {Formal Verification, Mechanized Semantics, Rocq, eBPF}
+}
+
+@inproceedings{ebpf2026,
+author = {
+  Tang, Yazhou and
+  Yuan {✉}, Shenghao and
+  Talpin, Jean-Pierre and
+  Chen {✉}, Mingshuai},
+title = {Formal Specification of Linux eBPF Instruction Set Architecture in Sail},
+year = {2026},
+isbn = {9798400729119},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3837779.3838167},
+doi = {10.1145/3837779.3838167},
+abstract = {eBPF has become a widely used mechanism for extending the Linux kernel, and recent standardization efforts resulted in RFC 9669, the first eBPF ISA standard. However, eBPF still lacks a formal ISA reference that is both executable and presented as an ISA-style document. This paper presents a Sail formalization covering all 153 sequential instructions in the Linux 7.1 eBPF interpreter. For the remaining 28 atomic instructions, it defines encodings, register effects, and memory-effect annotations, but not a concurrent memory semantics. From the same Sail source, we generate a human-readable formal specification document and Rocq definitions. We also provide a handwritten Rocq execution layer consisting of a Rocq driver and a CompCert-backed runtime to execute the generated definitions.},
+booktitle = {Proceedings of the 4th Workshop on EBPF and Kernel Extensions},
+pages = {26–32},
+numpages = {7},
+keywords = {eBPF, Sail, Mechanized Semantics, Formal Specification, Linux Kernel},
+location = {Prague, Czech Republic},
+series = {eBPF'26}
+}
