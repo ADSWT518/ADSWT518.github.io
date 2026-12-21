@@ -43,3 +43,7 @@ weight = 3
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true
+
+# Keep an edit-only page from acquiring a publication date via .Date.
+[frontmatter]
+  date = ["date", "publishDate", "pubdate", "published"]
