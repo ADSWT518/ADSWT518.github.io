@@ -72,11 +72,11 @@ h6::before {
   color: white;
 }
 
-a {
+a, .pub-copy {
   border-bottom: 3px solid var(--darkMaincolor);
   color: inherit;
 }
-a:hover {
+a:hover, .pub-copy:hover {
   background-color: var(--darkMaincolor);
   color: black;
 }

@@ -8,9 +8,9 @@
 }
 html {
   color: #232333;
-  font-family: 'Roboto Mono', monospace;
-  font-size: 15px;
-  line-height: 1.6em;
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
 }
 body{
   display: block;
@@ -25,9 +25,8 @@ body{
   color: #fff;
 }
 
-p {
-  font-family: 'Fira Sans', sans-serif;
-  line-height: 1.5;
+header .main, h1, h2, h3, h4, h5, h6, pre, code, kbd, samp, .pub-bibtex {
+  font-family: 'IBM Plex Mono', monospace;
 }
 
 hr {
@@ -43,12 +42,19 @@ blockquote {
   padding-left: 1em;
 }
 
-a {
+.pub-copy {
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  min-width: 11ch;
+}
+a, .pub-copy {
   border-bottom: 3px solid var(--maincolor);
   color: inherit;
   text-decoration: none;
 }
-a:hover {
+a:hover, .pub-copy:hover {
     background-color: var(--hovercolor);
     color: #fff;
 }
@@ -149,6 +155,11 @@ h1, h2, h3, h4, h5, h6 {
   margin-top: 2em;
 }
 
+:is(h1, h2, h3, h4, h5, h6)::before {
+  font-family: Arial, sans-serif;
+  font-weight: 400;
+  letter-spacing: .1em;
+}
 h1::before { color: var(--maincolor); content: '# '; }
 h2::before { color: var(--maincolor); content: '## '; }
 h3::before { color: var(--maincolor); content: '### '; }
@@ -215,7 +226,6 @@ article .title {
 }
 
 .callout p {
-  font-family: 'IBM Plex Mono', monospace;
   margin: 0;
 }
 
@@ -340,3 +350,21 @@ table td{
   padding: 6px 13px;
   border: 1px solid #dfe2e5;
 }
+
+/* Publications use Archie's heading markers and link colors. */
+html:has(.publications) { scrollbar-gutter: stable; }
+.pub h2 { margin: 1.6em 0 .6em; }
+.pub p { margin: .3rem 0; }
+.pub-authors span { display: inline-block; }
+.pub sup { line-height: 0; }
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin-top: .75rem;
+}
+.pub-copy, .pub-links summary { cursor: pointer; }
+.pub-bibtex { box-sizing: border-box; width: 100%; margin-top: .75rem; }
+.pub-links details { display: contents; }
+.pub-links details::details-content { flex-basis: 100%; }
+.pub-links details:not([open])::details-content { display: none; }
