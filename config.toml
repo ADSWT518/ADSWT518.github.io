@@ -40,10 +40,10 @@ name = "Open-Source"
 pageRef = "/osc"
 weight = 3
 
-[[menu.main]]
-name = "Blog"
-url = "/posts"
-weight = 4
+# [[menu.main]]
+# name = "Blog"
+# url = "/posts"
+# weight = 4
 
 [[menu.main]]
 name = "Misc"
